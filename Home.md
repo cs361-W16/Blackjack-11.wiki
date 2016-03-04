@@ -10,6 +10,12 @@ Confirmation: The user will be able to see the two cards
 
 **Player should be able to hit, stay or double down, split, or fold (JAYDEEP)**
 
+Card: As a player, I want to be able to hit or stay to increase my chances of winning or double down to win or lose twice as much money.
+
+Conversation: There will be buttons at the bottom of the game page that allow the user to hit, stay, or double their bet. 
+
+Confirmation: The user will be able to hit, stay or double down.
+
 **The dealer should play following "Dealer Rules", and game should arrive at a resolution (win-lose-draw) (SHOTARO)**
 
 **Initial Bet (Anti) (WILLIAM)**
