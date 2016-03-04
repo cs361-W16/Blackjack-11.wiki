@@ -50,11 +50,12 @@ Confirmation:
 ![](https://github.com/cs361-W16/Blackjack-11/blob/master/images/uml1.png)
 
 ### PAPER PROTOTYPES
-![](https://github.com/cs361-W16/Blackjack-11/blob/master/images/BlankState.jpg)
+
 **Blank State**
+![](https://github.com/cs361-W16/Blackjack-11/blob/master/images/BlankState.jpg)
 
-![](https://github.com/cs361-W16/Blackjack-11/blob/master/images/RegularState.jpg)
 **Regular State**
+![](https://github.com/cs361-W16/Blackjack-11/blob/master/images/RegularState.jpg)
 
-![](https://github.com/cs361-W16/Blackjack-11/blob/master/images/ErrorState.jpg)
 **Error State**
+![](https://github.com/cs361-W16/Blackjack-11/blob/master/images/ErrorState.jpg)
