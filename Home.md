@@ -1,6 +1,6 @@
 Welcome to the Blackjack-11 wiki!
 
-**Deal initial hands to both player and dealer (DANIEL)**
+**Deal initial hands to both player and dealer, and webpage setup(DANIEL)**
 
 Card: As a user, I want to receive two cards at the start of the game, so that I can start playing BlackJack.
 
