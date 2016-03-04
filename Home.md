@@ -1,4 +1,4 @@
-Welcome to the Blackjack-11 wiki!
+# Welcome to the Blackjack-11 wiki!
 
 **Deal initial hands to both player and dealer, and webpage setup(DANIEL)**
 
@@ -44,4 +44,5 @@ Conversation:
 Confirmation: 
 
 
-UML CLASS DIAGRAM:
+**UML CLASS DIAGRAM:**
+![](http://postimg.org/image/kh4odzcal/)
