@@ -45,4 +45,4 @@ Confirmation:
 
 
 **UML CLASS DIAGRAM:**
-![](http://postimg.org/image/kh4odzcal/)
+![](https://github.com/cs361-W16/Blackjack-11/blob/master/uml1.png)
