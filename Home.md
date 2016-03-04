@@ -1,5 +1,7 @@
 # Welcome to the Blackjack-11 wiki!
 
+# TASKS & USER STORIES
+
 **Deal initial hands to both player and dealer, and webpage setup(DANIEL)**
 
 Card: As a user, I want to receive two cards at the start of the game, so that I can start playing BlackJack.
@@ -44,5 +46,5 @@ Conversation:
 Confirmation: 
 
 
-**UML CLASS DIAGRAM:**
+# PROPOSED UML CLASS DIAGRAM:
 ![](https://github.com/cs361-W16/Blackjack-11/blob/master/uml1.png)
