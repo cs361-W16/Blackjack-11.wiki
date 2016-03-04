@@ -19,6 +19,7 @@ Confirmation: The user will be able to hit, stay or double down.
 **The dealer should play following "Dealer Rules", and game should arrive at a resolution (win-lose-draw) (SHOTARO)**
 
 Card: As a user, I want the dealer to end the game
+
 Conversation: 
 - Dealer will show their hand
 - Dealer will then add their cards (Ace = 11)
@@ -26,6 +27,7 @@ Conversation:
 - If points >= 17, dealer will hold
 - Will have to check if points goes over 21, if it goes over, player wins
 - If player points = dealer points, its a tie
+
 Confirmation:
 - Show the dealer’s hand
 - Add points of dealer’s hands
