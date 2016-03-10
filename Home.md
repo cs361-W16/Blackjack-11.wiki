@@ -41,9 +41,9 @@ Confirmation:
 
 Card: As a user, I want to be able to place bets, so that I can have a chance to win or lose
 
-Conversation: 
+Conversation: There will be buttons at the bottom to allow the user to bet whatever they wish to bet
 
-Confirmation: 
+Confirmation: The user will be able to bet and play the game
 
 
 ### PROPOSED UML CLASS DIAGRAM:
