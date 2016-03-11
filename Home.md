@@ -49,6 +49,9 @@ Confirmation: The user will be able to bet and play the game
 ### PROPOSED UML CLASS DIAGRAM:
 ![](https://github.com/cs361-W16/Blackjack-11/blob/master/images/uml1.png)
 
+### IMPLEMENTED UML CLASS DIAGRAM:
+![](https://github.com/cs361-W16/Blackjack-11/blob/master/images/implementedUML.png)
+
 ### PAPER PROTOTYPES
 
 **Blank State**
